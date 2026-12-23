@@ -1,0 +1,17 @@
+flowchart TD
+    A[Daily order CSV files] --> B[Unity Catalog Volume]
+    B --> C[Auto Loader]
+    C --> D[Bronze: Raw orders]
+    D --> E[Silver: Cleaned orders]
+    E --> F[Gold: Daily summary]
+    E --> G[Gold: Category revenue]
+    E --> H[Gold: City revenue]
+    E --> I[Gold: Payment revenue]
+    F --> J[Validation Notebook]
+    G --> J
+    H --> J
+    I --> J
+    K[Daily schedule] --> L[Databricks Job]
+    M[File-arrival trigger] --> L
+    L --> C
+    L --> J

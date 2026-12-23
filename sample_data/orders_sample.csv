@@ -1,0 +1,11 @@
+order_id,customer_id,customer_name,city,product,category,quantity,unit_price,discount_percent,payment_method,order_status,order_date
+1,101,Hemanth,Hyderabad,Laptop,Electronics,1,55000,10,Card,Completed,2026-01-05
+2,102,Ravi,Bangalore,Shoes,Fashion,2,2500,5,UPI,Completed,2026-01-06
+3,103,Priya,Chennai,Rice,Grocery,3,1200,0,Cash on Delivery,Completed,2026-01-07
+4,104,Sneha,Mumbai,Sofa,Furniture,1,35000,15,Net Banking,Cancelled,2026-01-08
+5,105,Anil,Delhi,Mobile,Electronics,1,25000,10,Card,Returned,2026-01-09
+6,106,Meena,Pune,Watch,Fashion,1,4999,20,UPI,Completed,2026-01-10
+7,107,Kiran,Hyderabad,Chair,Furniture,4,7000,5,Card,Completed,2026-01-11
+8,108,Divya,Bangalore,Headphones,Electronics,2,3000,10,UPI,Completed,2026-01-12
+9,109,Arjun,Chennai,Milk,Grocery,5,60,0,Cash on Delivery,Completed,2026-01-13
+10,110,Kavya,Mumbai,Table,Furniture,1,12000,15,Net Banking,Completed,2026-01-14
